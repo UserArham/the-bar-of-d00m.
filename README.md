@@ -33,8 +33,19 @@ Scratch Team
 
 
 
-<img width="912" height="31" alt="image" src="https://github.com/user-attachments/assets/eed6640e-8d91-4d1b-b93f-88713d3d3ad1" />
+
+<img width="1204" height="732" alt="image" src="https://github.com/user-attachments/assets/3b9e925e-f9a7-44d8-aa66-120e53e31e48" />
 
 
 
-(Scratch still has a price 🤣)
+
+(I don't care about my account, because... I am too old for that. 😎)
+
+
+
+<img width="658" height="411" alt="Screenshot 2026-11-28 12 02 27 AM" src="https://github.com/user-attachments/assets/d75be036-efa6-4e0f-9261-19f2d5312cf0" />
+
+
+
+i just like circling letters sometimes
+
