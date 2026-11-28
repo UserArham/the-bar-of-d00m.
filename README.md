@@ -26,9 +26,7 @@ Scratch Team
 - November 4, 2026
 
 # Latest Memes for this moment:
-<img width="1350" height="714" alt="image" src="https://github.com/user-attachments/assets/4ca14467-a40b-4ece-a9f4-a9fa02d0910e" />
+<img width="676" height="117" alt="image" src="https://github.com/user-attachments/assets/786f9285-6d05-49c3-a8e7-1eca53ab385b" />
 
 
-
-
-(THATS PRETTY CURSED)
+(While I was gone, I got way too popular!)
