@@ -30,3 +30,11 @@ Scratch Team
 
 
 (While I was gone, I got way too popular!)
+
+
+
+<img width="912" height="31" alt="image" src="https://github.com/user-attachments/assets/eed6640e-8d91-4d1b-b93f-88713d3d3ad1" />
+
+
+
+(Scratch still has a price 🤣)
