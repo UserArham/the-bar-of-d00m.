@@ -1,51 +1,45 @@
-# NOW MY FRIENDS MISS ME
-<img width="709" height="139" alt="image" src="https://github.com/user-attachments/assets/f35ff72e-61aa-4aec-9213-7a30b4081b45" />
+# I'M BACK
+<img width="653" height="246" alt="image" src="https://github.com/user-attachments/assets/62ec8bbc-ac7a-45d7-9686-2b022ceb609b" />
 
 
 
 # Latest News: 
-
 This is an automated response to let you know that we've received the message you sent to Scratch. Scratch is a small nonprofit organization, and we're working hard to support our community of millions of Scratchers around the world. Please be patient when waiting for a response, and try not to send us multiple messages about the same issue as this will slow down the process for everyone. We review each message we receive and will get to yours as soon as we are able, but there may be a delay. 
 
 
 
 We know that you may need to use Scratch for school assignments. We unfortunately can't prioritize your appeal because of this. You are welcome to download the Scratch App for your device which will allow you to create projects offline without accessing the Scratch community: https://scratch.mit.edu/download
 
-- October 28, 2026
 
-Thank you for contacting us. 
+We appreciate your patience during this time.
 
-We block accounts for talking about suicide or self harm because we don’t believe that Scratch is the best place to have these difficult conversations. These topics can be intense for other Scratchers and often lead to upsetting conversations. Your account was blocked due to posting a project with lyrics that included self-harm: "misery. - pupsies". 
+Scratch Team
 
-Before we process your appeal, we wanted to ensure you are safe and not currently going through a difficult time. Please let us know. 
-​
+- November 30, 2026
+
+---
+
+Thank you for your patience. 
+
+We are relieved to hear that you are safe. Please keep all content and comments appropriate for Scratch. ​We want to be sure you are able to receive the support you deserve. You can talk to an adult that you trust or chat online with a trained counselor at https://www.crisistextline.org/ or http://teenlineonline.org/.
+
+We've unblocked your account but please remember that Scratch is for kids ages 8 and up so it's important to keep your content appropriate for all ages. 
+
+Scratch On!
+
 
 Alex,
-Scratch Team 
+Scratch Team
 
-- November 4, 2026
+
+- November 30, 2026
 
 # Latest Memes for this moment:
-<img width="676" height="117" alt="image" src="https://github.com/user-attachments/assets/786f9285-6d05-49c3-a8e7-1eca53ab385b" />
-
-
-(While I was gone, I got way too popular!)
+<img width="1364" height="716" alt="image" src="https://github.com/user-attachments/assets/b6689888-dad9-4d17-a8c6-923d4c4ad307" />
 
 
 
 
-<img width="1204" height="732" alt="image" src="https://github.com/user-attachments/assets/3b9e925e-f9a7-44d8-aa66-120e53e31e48" />
+(Got back in Scratch!)
 
-
-
-
-(I don't care about my account, because... I am too old for that. 😎)
-
-
-
-<img width="658" height="411" alt="Screenshot 2026-11-28 12 02 27 AM" src="https://github.com/user-attachments/assets/d75be036-efa6-4e0f-9261-19f2d5312cf0" />
-
-
-
-i just like circling letters sometimes
 
